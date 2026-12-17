@@ -1,0 +1,17 @@
+{
+ "healthy": "Leaf looks healthy. Keep regular watering and sunlight.",
+ "early_blight": "Remove infected leaves, avoid wetting leaves, ask local expert about fungicide.",
+ "late_blight": "Remove infected plants quickly, improve air flow, consult local agriculture expert.",
+ "leaf_mold": "Reduce humidity, space plants apart, remove affected leaves.",
+ "bacterial_spot": "Remove infected leaves, avoid overhead watering, clean tools.",
+ "black_rot": "Remove infected fruit/leaves, prune dead wood, clean fallen leaves.",
+ "powdery_mildew": "Improve air flow, avoid wetting leaves, remove badly infected leaves.",
+ "rust": "Remove infected leaves, avoid overhead watering, space plants for air flow.",
+ "scab": "Remove fallen leaves, prune for air flow, ask local expert about spray timing.",
+ "mosaic_virus": "No cure. Remove infected plant, wash hands/tools, control insects.",
+ "yellow_leaf_curl_virus": "Remove infected plant, control whiteflies, use healthy seedlings.",
+ "septoria_leaf_spot": "Remove infected lower leaves, mulch soil, avoid overhead watering.",
+ "target_spot": "Remove infected leaves, improve air flow, avoid wetting foliage.",
+ "spider_mites": "Spray underside of leaves with water, remove badly infected leaves.",
+ "haunglongbing": "Serious citrus disease. Consult local agriculture expert immediately."
+}
